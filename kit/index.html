@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kit Culto no Lar | Palavra &amp; Oração</title>
+<meta name="description" content="12 roteiros prontos para o culto em família, uma vez por semana, em 20 a 30 minutos. R$ 15.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Palavra &amp; Oração"><meta property="og:title" content="Kit Culto no Lar"><meta property="og:description" content="12 roteiros prontos para o culto em família, uma vez por semana, em 20 a 30 minutos. R$ 15."><meta property="og:url" content="https://rwgv17-max.github.io/palavraeoracao/kit/"><meta property="og:image" content="https://rwgv17-max.github.io/palavraeoracao/kit/img/og-kit.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/palavraeoracao/kit/img/marca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --yellow: #FFD45C; --cream: #FFFCF6; --butter: #FFF3D1; --ink: #2A2522; --muted: #6E645B;
+    --coral: #FF6B5B; --coral-dark: #E24E3E; --orange: #FF9F43; --mustard: #E0A800; --green: #3DB57A;
+    --teal: #1FA59A; --sky: #3FA7D6; --purple: #8E6CCF; --pink: #F0648C; --line: #EDE3D3;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: "Lora", Georgia, serif; font-size: 18px; line-height: 1.6; color: var(--ink); background: var(--cream); -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; display: block; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3 { font-family: "Poppins", system-ui, sans-serif; font-weight: 700; line-height: 1.1; margin: 0; }
+  h2 { font-size: clamp(28px, 4vw, 40px); }
+  p { margin: 0 0 14px; }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
+  .sans { font-family: "Poppins", system-ui, sans-serif; }
+  .chip { display: inline-block; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 14px; color: #FFF; padding: 5px 14px; border-radius: 999px; }
+  .faixa-cores { display: flex; height: 10px; }
+  .faixa-cores i { flex: 1; }
+
+  .btn { display: inline-block; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 18px; text-decoration: none; background: var(--coral); color: #FFF;
+         padding: 16px 30px; border-radius: 999px; box-shadow: 0 5px 0 var(--coral-dark); transition: transform .15s ease, box-shadow .15s ease; border: 0; cursor: pointer; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 7px 0 var(--coral-dark); }
+  .btn:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--coral-dark); }
+  .garantia { font-family: "Poppins", sans-serif; font-size: 14px; color: var(--muted); margin-top: 30px; }
+
+  /* topo + hero */
+  .hero { background: var(--yellow); padding: 22px 0 64px; overflow: hidden; }
+  .topo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+  .logo { display: inline-flex; align-items: center; gap: 10px; background: #FFF; border-radius: 999px; padding: 7px 18px 7px 10px; text-decoration: none; color: #161616; }
+  .logo img { height: 42px; width: auto; }
+  .logo span { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 15px; line-height: 1.02; }
+  .topo > a:last-child { font-family: "Poppins", sans-serif; font-weight: 500; font-size: 15px; color: var(--ink); }
+  .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+  .hero .chip { background: var(--coral); }
+  .hero h1 { font-size: clamp(40px, 6vw, 66px); margin: 14px 0 0; }
+  .hero .sub { font-size: 21px; margin: 18px 0 26px; max-width: 30em; }
+  .preco { display: flex; align-items: baseline; gap: 14px; margin-bottom: 22px; font-family: "Poppins", sans-serif; flex-wrap: wrap; }
+  .preco strong { font-size: 46px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+  .preco span { font-size: 15px; color: #5A4C3C; }
+  .hero .garantia { color: #5A4C3C; }
+  .capa-wrap { justify-self: center; }
+  .capa-wrap img { width: min(360px, 76vw); border-radius: 10px; border: 8px solid #FFF; box-shadow: 0 22px 48px rgba(120,70,0,.28); transform: rotate(2.5deg); }
+
+  /* vídeo de apresentação (bloco padrão das páginas) */
+  .apresentacao { padding: 72px 0 24px; text-align: center; }
+  .apresentacao h2 { margin-bottom: 10px; }
+  .apresentacao > .wrap > p { color: var(--muted); max-width: 34em; margin: 0 auto 28px; }
+  .video { position: relative; max-width: 860px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; background: #1C1714;
+           border: 6px solid #FFF; box-shadow: 0 16px 40px rgba(60,40,20,.18); }
+  .video img, .video iframe, .video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+  .video button { position: absolute; inset: 0; width: 100%; background: linear-gradient(180deg, rgba(20,12,6,0) 40%, rgba(20,12,6,.45)); border: 0; cursor: pointer; }
+  .video .play { position: absolute; left: 50%; top: 50%; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; background: var(--coral);
+                 box-shadow: 0 8px 24px rgba(0,0,0,.3); transition: transform .15s ease; }
+  .video .play::after { content: ""; position: absolute; left: 36px; top: 28px; border-style: solid; border-width: 18px 0 18px 28px; border-color: transparent transparent transparent #FFF; }
+  .video button:hover .play { transform: scale(1.06); }
+  .video .legenda { position: absolute; left: 22px; bottom: 16px; color: #FFF; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 16px; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+  .video .aviso-video { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); background: rgba(255,255,255,.95); color: var(--ink); font-family: "Poppins", sans-serif;
+                        font-size: 14px; padding: 8px 16px; border-radius: 999px; display: none; white-space: nowrap; }
+  .video.sem-video .aviso-video { display: block; }
+  .video.sem-video .legenda { display: none; }
+
+  /* problema */
+  .problema { padding: 64px 0 40px; }
+  .problema .wrap { max-width: 800px; }
+  .faltas { font-family: "Poppins", sans-serif; font-weight: 700; font-size: clamp(26px, 3.6vw, 34px); line-height: 1.3; margin: 20px 0 22px; }
+  .faltas span { display: block; }
+  .ilustra { border-radius: 22px; overflow: hidden; margin-top: 30px; border: 6px solid #FFF; box-shadow: 0 12px 32px rgba(60,40,20,.14); }
+
+  /* o que vem */
+  .kit { padding: 48px 0 80px; }
+  .kit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; margin-top: 30px; }
+  .itens { list-style: none; padding: 0; margin: 0; }
+  .itens li { display: grid; grid-template-columns: 30px 1fr; column-gap: 14px; padding: 14px 0; border-bottom: 1px dotted #D9CCB8; }
+  .itens li::before { content: ""; grid-row: span 2; width: 18px; height: 18px; border-radius: 50%; margin-top: 5px; background: var(--c); }
+  .itens b { font-family: "Poppins", sans-serif; font-size: 18px; }
+  .itens span { color: var(--muted); font-size: 17px; }
+  .paginas { position: relative; min-height: 520px; }
+  .paginas img { position: absolute; width: 70%; border-radius: 6px; box-shadow: 0 16px 38px rgba(60,40,20,.2); }
+  .paginas img:first-child { left: 0; top: 30px; transform: rotate(-4deg); }
+  .paginas img:last-child { right: 0; top: 0; transform: rotate(3deg); }
+
+  /* 7 momentos */
+  .momentos { background: var(--butter); padding: 80px 0; }
+  .momentos .intro { color: var(--muted); margin: 12px 0 30px; }
+  .passos { display: grid; grid-template-columns: repeat(7, 1fr); gap: 12px; list-style: none; padding: 0; margin: 0; counter-reset: p; }
+  .passos li { counter-increment: p; background: #FFF; border-radius: 18px; padding: 18px 14px 20px; border-top: 6px solid var(--c); }
+  .passos li::before { content: counter(p); display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--c); color: #FFF;
+                       font-family: "Poppins", sans-serif; font-weight: 700; margin-bottom: 10px; }
+  .passos b { display: block; font-family: "Poppins", sans-serif; font-size: 16px; margin-bottom: 4px; }
+  .passos span { display: block; font-size: 15px; line-height: 1.45; color: var(--muted); }
+
+  /* temas */
+  .temas { padding: 80px 0; }
+  .lista-temas { list-style: none; padding: 0; margin: 30px 0 0; columns: 2; column-gap: 48px; }
+  .lista-temas li { break-inside: avoid; display: flex; gap: 14px; align-items: center; padding: 10px 0; border-bottom: 1px dotted #D9CCB8; font-size: 18px; }
+  .lista-temas li i { flex: none; width: 30px; height: 30px; border-radius: 50%; color: #FFF; font-family: "Poppins", sans-serif; font-weight: 700; font-style: normal; font-size: 14px;
+                      display: grid; place-items: center; }
+
+  /* faq */
+  .faq { padding: 0 0 80px; }
+  .faq .wrap { max-width: 800px; }
+  details { border-bottom: 1px dotted #D9CCB8; padding: 16px 0; }
+  summary { cursor: pointer; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 18px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--coral); font-size: 26px; line-height: 1; }
+  details[open] summary::after { content: "−"; }
+  details p { margin: 10px 0 0; color: var(--muted); }
+
+  /* final */
+  .final { background: var(--yellow); text-align: center; padding: 72px 0 84px; }
+  .final .ilustra { max-width: 640px; margin: 0 auto 40px; }
+  .final h2 { max-width: 16em; margin: 0 auto 14px; }
+  .final p { max-width: 34em; margin: 0 auto 24px; color: #4A3A2E; }
+  .final .preco { justify-content: center; }
+  .final .garantia { color: #5A4C3C; margin-top: 30px; margin-bottom: 0; }
+
+  footer { background: var(--ink); color: #CFC6BC; font-family: "Poppins", sans-serif; font-size: 13px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 24px; padding-bottom: 96px; }
+  footer a { color: #CFC6BC; }
+
+  .barra { display: none; }
+
+  @media (max-width: 860px) {
+    body { font-size: 17px; }
+    .topo { margin-bottom: 28px; }
+    .logo img { height: 34px; }
+    .logo span { font-size: 13px; }
+    .hero-grid, .kit-grid { grid-template-columns: 1fr; gap: 32px; }
+    .capa-wrap { order: -1; }
+    .capa-wrap img { width: min(250px, 62vw); }
+    .apresentacao { padding-top: 56px; }
+    .video { border-width: 4px; border-radius: 16px; }
+    .video .play { width: 72px; height: 72px; margin: -36px 0 0 -36px; }
+    .video .play::after { left: 28px; top: 21px; border-width: 15px 0 15px 23px; }
+    .paginas { min-height: 0; display: flex; gap: 12px; }
+    .paginas img { position: static; width: 50%; transform: none !important; }
+    .passos { grid-template-columns: 1fr 1fr; }
+    .lista-temas { columns: 1; }
+    .barra { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: var(--ink); padding: 12px 16px; gap: 12px; align-items: center;
+             justify-content: space-between; box-shadow: 0 -6px 20px rgba(0,0,0,.2); transform: translateY(110%); transition: transform .25s ease; }
+    .barra.on { transform: none; }
+    .barra .sans { color: #FFF; font-size: 14px; line-height: 1.3; }
+    .barra strong { color: var(--yellow); font-size: 20px; display: block; }
+    .barra .btn { padding: 11px 20px; font-size: 16px; box-shadow: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topo">
+      <a class="logo" href="/palavraeoracao/kit/"><img src="img/marca.png" alt=""><span>Palavra &amp;<br>Oração</span></a>
+      <a href="#perguntas">Dúvidas</a>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <span class="chip">KIT</span>
+        <h1>Culto no lar, sem complicação.</h1>
+        <p class="sub">12 roteiros prontos para reunir a família em volta da Bíblia, uma vez por semana, em 20 a 30 minutos. Adultos e crianças juntos.</p>
+        <div class="preco"><strong>R$ 15</strong><span>pagamento único, acesso na hora</span></div>
+        <a class="btn" href="#comprar" id="cta-topo">Quero o kit por R$ 15</a>
+        <p class="garantia">PDF para ler no celular ou imprimir. 7 dias de garantia.</p>
+      </div>
+      <div class="capa-wrap"><img src="img/capa.jpg" alt="Capa do Kit Culto no Lar"></div>
+    </div>
+  </div>
+</header>
+<div class="faixa-cores" aria-hidden="true"><i style="background:#FF6B5B"></i><i style="background:#FF9F43"></i><i style="background:#E0A800"></i><i style="background:#3DB57A"></i><i style="background:#1FA59A"></i><i style="background:#3FA7D6"></i><i style="background:#8E6CCF"></i></div>
+
+<main>
+<!-- Vídeo de apresentação: bloco padrão. Aceita YouTube (data-youtube) ou arquivo MP4 (data-mp4) (ex.: data-youtube="dQw4w9WgXcQ"). -->
+<section class="apresentacao">
+  <div class="wrap">
+    <h2>Veja o kit por dentro</h2>
+    <p>Assista à apresentação e veja como funciona um culto no lar com os roteiros.</p>
+    <div class="video" data-youtube="" data-mp4="img/apresentacao.mp4">
+      <img src="img/familia.jpg" alt="">
+      <button type="button" aria-label="Assistir ao vídeo de apresentação do kit"><span class="play"></span><span class="legenda">Assistir à apresentação</span></button>
+      <span class="aviso-video">O vídeo de apresentação entra aqui.</span>
+    </div>
+  </div>
+</section>
+
+<section class="problema">
+  <div class="wrap">
+    <h2>A vontade existe. O que falta é o caminho.</h2>
+    <div class="faltas"><span style="color:var(--teal)">Falta tempo.</span><span style="color:var(--orange)">Falta costume.</span><span style="color:var(--coral)">Falta um roteiro.</span></div>
+    <p>Muita família quer orar e ler a Bíblia junto, mas trava na hora de começar: o que ler, o que falar, como prender a atenção das crianças. O kit entrega tudo pronto. Vocês só precisam separar a noite e abrir a Bíblia.</p>
+    <div class="ilustra"><img src="img/ilustra.jpg" alt="Mãe lendo a Bíblia para os filhos no sofá"></div>
+  </div>
+</section>
+
+<section class="kit">
+  <div class="wrap">
+    <h2>O que vem no kit</h2>
+    <div class="kit-grid">
+      <ul class="itens">
+        <li style="--c:var(--coral)"><b>12 roteiros de culto no lar</b><span>Um para cada semana, com leitura bíblica, reflexão, perguntas, atividade e oração.</span></li>
+        <li style="--c:var(--orange)"><b>Guia de como usar</b><span>Os 7 momentos de cada encontro e dicas para a família começar bem.</span></li>
+        <li style="--c:var(--green)"><b>Atividades com o que vocês têm em casa</b><span>Pote, pedrinhas, papel e lápis. Nada para comprar.</span></li>
+        <li style="--c:var(--sky)"><b>Tabela das 12 semanas</b><span>Para marcar cada culto realizado e celebrar juntos no final.</span></li>
+        <li style="--c:var(--pink)"><b>Caderno de pedidos de oração</b><span>Para anotar os pedidos da família e registrar as respostas.</span></li>
+      </ul>
+      <div class="paginas">
+        <img src="img/pagina-como-usar.jpg" alt="Página Como usar este kit">
+        <img src="img/pagina-roteiro.jpg" alt="Página do roteiro da semana 1">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="momentos">
+  <div class="wrap">
+    <h2>Cada encontro em 7 momentos</h2>
+    <p class="intro">O roteiro conduz a família do começo ao fim. Ninguém precisa saber pregar.</p>
+    <ol class="passos">
+      <li style="--c:var(--coral)"><b>Louvor</b><span>Uma música que a família conheça.</span></li>
+      <li style="--c:var(--orange)"><b>Para começar</b><span>Uma pergunta para quebrar o gelo.</span></li>
+      <li style="--c:var(--mustard)"><b>Leitura</b><span>A passagem bíblica da semana.</span></li>
+      <li style="--c:var(--green)"><b>Reflexão</b><span>Um texto curto para um adulto ler.</span></li>
+      <li style="--c:var(--teal)"><b>Conversa</b><span>Perguntas para todos, inclusive as crianças.</span></li>
+      <li style="--c:var(--sky)"><b>Atividade</b><span>Algo prático para fazer junto.</span></li>
+      <li style="--c:var(--purple)"><b>Oração</b><span>Pronta ou com palavras próprias.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section class="temas">
+  <div class="wrap">
+    <h2>Os temas das 12 semanas</h2>
+    <ol class="lista-temas">
+      <li><i style="background:#FF6B5B">1</i>Deus no centro da nossa casa</li>
+      <li><i style="background:#3FA7D6">2</i>A gratidão muda o clima da casa</li>
+      <li><i style="background:#3DB57A">3</i>Palavras que constroem</li>
+      <li><i style="background:#8E6CCF">4</i>Perdoar como fomos perdoados</li>
+      <li><i style="background:#FF9F43">5</i>Honra aos pais, cuidado com os filhos</li>
+      <li><i style="background:#F0648C">6</i>Servir uns aos outros</li>
+      <li><i style="background:#1FA59A">7</i>Entregar as preocupações a Deus</li>
+      <li><i style="background:#E0A800">8</i>Contentamento e generosidade</li>
+      <li><i style="background:#FF6B5B">9</i>Aprendendo a orar juntos</li>
+      <li><i style="background:#3FA7D6">10</i>Amizades que aproximam de Deus</li>
+      <li><i style="background:#3DB57A">11</i>Coragem para fazer o que é certo</li>
+      <li><i style="background:#8E6CCF">12</i>Lembrar o que Deus já fez</li>
+    </ol>
+  </div>
+</section>
+
+<section class="faq" id="perguntas">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div style="margin-top:24px">
+      <details><summary>Preciso saber pregar ou conhecer muito a Bíblia?</summary><p>Não. O roteiro traz a leitura, o texto da reflexão, as perguntas e a oração. Basta um adulto conduzir seguindo a página.</p></details>
+      <details><summary>Serve para crianças pequenas?</summary><p>Sim. Cada roteiro tem uma pergunta pensada para as crianças e uma atividade prática que elas conseguem fazer.</p></details>
+      <details><summary>Como eu recebo o kit?</summary><p>Logo após a confirmação do pagamento, você recebe o link para baixar o PDF no e-mail cadastrado.</p></details>
+      <details><summary>Posso imprimir?</summary><p>Pode. O kit está em formato A4, com um roteiro por página, pronto para imprimir em casa.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se não fizer sentido para a sua família, devolvemos o valor.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="comprar">
+  <div class="wrap">
+    <div class="ilustra"><img src="img/familia.jpg" alt="Família reunida à mesa, de mãos dadas, orando"></div>
+    <h2>Comece o primeiro culto no lar ainda esta semana.</h2>
+    <p>12 roteiros prontos, atividades com o que vocês têm em casa e 7 dias de garantia.</p>
+    <div class="preco"><strong>R$ 15</strong><span>pagamento único</span></div>
+    <a class="btn" href="#comprar">Quero o kit por R$ 15</a>
+    <p class="garantia">Pix ou cartão. Acesso imediato ao PDF.</p>
+  </div>
+</section>
+</main>
+
+<div class="faixa-cores" aria-hidden="true"><i style="background:#FF6B5B"></i><i style="background:#FF9F43"></i><i style="background:#E0A800"></i><i style="background:#3DB57A"></i><i style="background:#1FA59A"></i><i style="background:#3FA7D6"></i><i style="background:#8E6CCF"></i></div>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Palavra &amp; Oração</span>
+    <span><a href="/palavraeoracao/privacidade/">Política de privacidade</a> &nbsp; <a href="/palavraeoracao/termos/">Termos de uso</a> &nbsp; <a href="mailto:projetopalavraeoracao@gmail.com">Contato</a></span>
+  </div>
+</footer>
+
+<div class="barra" id="barra" aria-hidden="true">
+  <div class="sans">Kit Culto no Lar<strong>R$ 15</strong></div>
+  <a class="btn" href="#comprar" tabindex="-1">Quero o kit</a>
+</div>
+
+<script>
+  // Barra de compra no celular: aparece depois que a pessoa rola além do botão do topo
+  const barra = document.getElementById('barra');
+  const topo = document.getElementById('cta-topo');
+  const final = document.getElementById('comprar');
+  let topoVisivel = true, finalVisivel = false;
+  const atualiza = () => barra.classList.toggle('on', !topoVisivel && !finalVisivel);
+  new IntersectionObserver(([e]) => { topoVisivel = e.isIntersecting || e.boundingClientRect.top > 0; atualiza(); }).observe(topo);
+  new IntersectionObserver(([e]) => { finalVisivel = e.isIntersecting; atualiza(); }).observe(final);
+
+  // Vídeo de apresentação: só carrega quando a pessoa clica (YouTube ou arquivo MP4)
+  document.querySelectorAll('.video').forEach((v) => {
+    v.querySelector('button').addEventListener('click', () => {
+      const id = (v.dataset.youtube || '').trim();
+      const mp4 = (v.dataset.mp4 || '').trim();
+      if (id) {
+        v.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) +
+          '?autoplay=1&rel=0" title="Vídeo de apresentação" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+      } else if (mp4) {
+        const video = document.createElement('video');
+        video.src = mp4; video.controls = true; video.autoplay = true; video.playsInline = true;
+        v.innerHTML = ''; v.appendChild(video); video.play().catch(() => {});
+      } else {
+        v.classList.add('sem-video');
+      }
+    });
+  });
+</script>
+</body>
+</html>
