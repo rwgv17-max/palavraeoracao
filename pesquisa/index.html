@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pesquisa Palavra &amp; Oração | Ganhe a Jornada de 7 dias</title>
+<meta name="description" content="5 minutos para ajudar a gente a fazer materiais cristãos para a sua família. No final, você ganha a Jornada de 7 dias de oração pela família.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Palavra &amp; Oração">
+<meta property="og:title" content="Responda e ganhe a Jornada de 7 dias de oração pela família">
+<meta property="og:description" content="Pesquisa de 5 minutos, quase tudo de tocar. No final, o e-book e os vídeos são seus.">
+<meta property="og:url" content="https://projetopalavraeoracao.com.br/pesquisa/">
+<meta property="og:image" content="https://projetopalavraeoracao.com.br/pesquisa/og-pesquisa.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/kit/img/marca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2A2522;--muted:#6E645B;--cream:#FFFCF6;--yellow:#FFD45C;--coral:#FF6B5B;--coral-dark:#E24E3E;--line:#EDE3D3;--ok:#3DB57A}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{background:var(--cream);color:var(--ink);font:18px/1.5 Lora,Georgia,serif;-webkit-font-smoothing:antialiased}
+.app{max-width:640px;margin:0 auto;min-height:100%;display:flex;flex-direction:column;padding:0 18px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0 8px}
+.logo{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:#161616}
+.logo img{height:36px}.logo span{font:700 14px/1.02 Poppins,sans-serif}
+.passo{font:600 13px Poppins,sans-serif;color:var(--muted)}
+.barra{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 0}
+.barra i{display:block;height:100%;width:0;background:var(--coral);border-radius:99px;transition:width .35s ease}
+main{flex:1;padding:26px 0 28px}
+.tela{animation:entra .35s ease both}
+.tela.sem{animation:none}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.secao{font:700 12px Poppins,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--coral-dark);margin:0 0 10px}
+h1,h2{font-family:Poppins,system-ui,sans-serif;line-height:1.18;margin:0 0 10px}
+h1{font-size:clamp(30px,8vw,42px)}h2{font-size:clamp(23px,6vw,29px)}
+.ajuda{font:500 15px Poppins,sans-serif;color:var(--muted);margin:0 0 18px}
+.ops{display:grid;gap:10px;margin-top:16px}
+.op{display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:16px;padding:15px 16px;font:500 17px/1.3 Poppins,sans-serif;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s,transform .1s}
+.op:active{transform:scale(.985)}
+.op .mk{flex:0 0 26px;height:26px;border:2px solid #CFC4B4;border-radius:50%;display:grid;place-items:center;transition:all .15s}
+.op.cx .mk{border-radius:8px}
+.op.on{border-color:var(--coral);background:#FFF4F2}
+.op.on .mk{background:var(--coral);border-color:var(--coral)}
+.op.on .mk::after{content:"";width:8px;height:13px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.op.off{opacity:.45}
+input[type=text],input[type=tel],input[type=email],textarea{width:100%;font:500 18px Poppins,sans-serif;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:14px;padding:15px 16px;outline:none}
+input:focus,textarea:focus{border-color:var(--coral)}
+textarea{min-height:130px;resize:vertical;line-height:1.4}
+label.campo{display:block;font:600 15px Poppins,sans-serif;margin:16px 0 6px}
+.grade{display:grid;gap:12px;margin-top:14px}
+.linha{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px 14px}
+.linha.feita{border-color:#F3D9CF}
+.linha p{margin:0 0 9px;font:600 16px/1.3 Poppins,sans-serif}
+.pills{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.pills button{font:600 13.5px Poppins,sans-serif;padding:10px 4px;border-radius:99px;border:2px solid var(--line);background:var(--cream);color:var(--ink);cursor:pointer}
+.pills button.on{background:var(--coral);border-color:var(--coral);color:#fff}
+.erro{min-height:24px;font:600 14px Poppins,sans-serif;color:var(--coral-dark);margin-top:10px}
+footer.nav{position:sticky;bottom:0;background:linear-gradient(transparent,var(--cream) 30%);padding:18px 0 calc(16px + env(safe-area-inset-bottom));display:flex;gap:10px}
+.btn{flex:1;font:700 18px Poppins,sans-serif;border:0;border-radius:99px;padding:17px 20px;cursor:pointer;background:var(--coral);color:#fff;box-shadow:0 5px 0 var(--coral-dark);text-decoration:none;text-align:center}
+.btn:disabled{opacity:.5}
+.btn.sec{flex:0 0 auto;background:#fff;color:var(--ink);box-shadow:0 5px 0 var(--line);border:2px solid var(--line);padding:15px 20px}
+.capa{background:var(--yellow);border-radius:26px;padding:26px 22px 24px;margin-top:6px}
+.capa p{margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 4px}
+.chips span{font:600 13px Poppins,sans-serif;background:#fff;border-radius:99px;padding:7px 12px}
+.presente{display:flex;gap:14px;align-items:center;background:#fff;border-radius:18px;padding:14px;margin-top:16px}
+.presente .ic{flex:0 0 46px;height:46px;border-radius:50%;background:var(--coral);display:grid;place-items:center;font-size:22px}
+.presente b{display:block;font:700 16px Poppins,sans-serif}.presente small{font:500 14px/1.35 Poppins,sans-serif;color:var(--muted)}
+.lgpd{font-size:14px;line-height:1.45;color:var(--muted);background:#fff;border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:18px}
+.lgpd a{color:var(--coral-dark)}
+.grandes{display:grid;gap:14px;margin:22px 0 10px}
+.gb{display:flex;align-items:center;gap:16px;text-decoration:none;background:#fff;color:var(--ink);border-radius:20px;padding:18px 20px;box-shadow:0 5px 0 rgba(0,0,0,.12)}
+.gb .ic{flex:0 0 52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--coral);color:#fff;font-size:24px}
+.gb.yt .ic{background:#C4302B}
+.gb b{display:block;font:700 20px Poppins,sans-serif}.gb small{display:block;font:500 14px/1.35 Poppins,sans-serif;color:var(--muted);margin-top:2px}
+.aviso{font:500 14px Poppins,sans-serif;opacity:.75;margin:6px 0 0}
+.cartao{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;background:#fff;border:2px solid var(--line);border-radius:20px;padding:16px;margin-top:26px}
+.cartao img{width:96px;border-radius:8px;box-shadow:0 6px 16px rgba(0,0,0,.14)}
+.cartao h3{font:700 18px/1.2 Poppins,sans-serif;margin:0 0 6px}.cartao p{font-size:15px;margin:0 0 10px;line-height:1.4}
+.cartao a{font:700 15px Poppins,sans-serif;color:var(--coral-dark)}
+.ok{width:62px;height:62px;border-radius:50%;background:#fff;display:grid;place-items:center;font:700 30px Poppins;color:var(--ok);margin-bottom:14px}
+.oculto{display:none!important}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <a class="logo" href="/"><img src="/kit/img/marca.png" alt=""><span>Palavra &amp;<br>Oração</span></a>
+    <span class="passo" id="passo"></span>
+  </header>
+  <div class="barra" id="barra"><i id="barraI"></i></div>
+  <main id="main"></main>
+  <footer class="nav" id="nav">
+    <button class="btn sec" id="voltar" type="button">Voltar</button>
+    <button class="btn" id="seguir" type="button">Começar</button>
+  </footer>
+</div>
+
+<script>
+const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSf91nZx0zzAr3dmxshzrsu1ukknGhC7sD0hzejT3_qzyMwMBA/formResponse";
+const PLAYLIST = "https://www.youtube.com/playlist?list=PLSxROkaDzUKg";
+const EBOOK = "/jornada/Jornada-7-Dias-de-Oracao-Palavra-e-Oracao.pdf";
+
+// sec = índice da seção no Google Forms (usado no pageHistory)
+const Q = [
+  {id:"q1", sec:0, s:"Quem é você", t:"radio", e:"1831114980", req:1, txt:"Qual sua faixa de idade?", ops:["18 a 24","25 a 34","35 a 44","45 a 59","60 ou mais"]},
+  {id:"q2", sec:0, s:"Quem é você", t:"radio", e:"363660648", req:1, txt:"Você é:", ops:["Mulher","Homem","Prefiro não dizer"]},
+  {id:"q3", sec:0, s:"Quem é você", t:"text", e:"36343511", req:1, txt:"Cidade e estado onde mora", ph:"Ex.: Porto Alegre, RS"},
+  {id:"q4", sec:0, s:"Quem é você", t:"radio", e:"2116325789", req:0, txt:"Qual igreja ou denominação você frequenta?", ajuda:"Opcional.", ops:["Assembleia de Deus","Batista","Presbiteriana","Metodista","Quadrangular","Universal","Congregação Cristã no Brasil","Igreja do Evangelho Pleno ou comunidade independente","Não frequento no momento","Outra"]},
+  {id:"q5", sec:0, s:"Quem é você", t:"check", e:"1484605129", req:1, txt:"Você serve em alguma área na igreja?", ajuda:"Pode marcar mais de uma.", ops:["Sou membro, sem função específica","Líder de célula ou pequeno grupo","Líder ou professor(a) de jovens e adolescentes","Professor(a) de EBD ou ministério infantil","Louvor","Intercessão","Pastor(a), obreiro(a) ou missionário(a)"]},
+  {id:"q6", sec:0, s:"Quem é você", t:"check", e:"2058516041", req:1, txt:"Sua família hoje:", ajuda:"Pode marcar mais de uma.", ops:["Casado(a)","Solteiro(a)","Tenho filhos até 12 anos","Tenho filhos de 13 a 17 anos","Tenho filhos com 18 ou mais","Não tenho filhos"]},
+  {id:"q7", sec:1, s:"Sua vida com Deus", t:"radio", e:"205942930", req:1, txt:"Com que frequência você separa um momento para orar ou ler a Bíblia?", ops:["Todos os dias","Algumas vezes por semana","Uma vez por semana","Raramente"]},
+  {id:"q8", sec:1, s:"Sua vida com Deus", t:"check", e:"1101670834", req:1, max:2, txt:"O que mais atrapalha seu momento com Deus?", ajuda:"Marque até 2.", ops:["Falta de tempo ou rotina","Não sei por onde começar na Bíblia","Me distraio fácil","Me sinto seco(a), sem ânimo","Começo e não consigo manter","Não sinto dificuldade"]},
+  {id:"q9", sec:1, s:"Sua vida com Deus", t:"radio", e:"798875177", req:1, txt:"Sua família faz culto no lar?", ops:["Toda semana","De vez em quando","Já fizemos, mas paramos","Nunca fizemos, mas gostaria","Nunca fizemos e não tenho interesse"]},
+  {id:"q10", sec:1, s:"Sua vida com Deus", t:"check", e:"392587614", req:0, txt:"O que mais dificulta o culto em família?", ajuda:"Opcional. Pode marcar mais de uma.", ops:["Falta de tempo","Não sei como conduzir","Os filhos não se interessam","Meu cônjuge não participa","Falta material pronto","Moro sozinho(a)"]},
+  {id:"q11", sec:2, s:"Conteúdo cristão", t:"check", e:"93426229", req:1, txt:"Onde você mais vê ou ouve conteúdo cristão?", ajuda:"Pode marcar mais de uma.", ops:["YouTube","Instagram","TikTok","WhatsApp (grupos e status)","Spotify ou podcasts","Facebook","Rádio ou TV","Livros impressos"]},
+  {id:"q12", sec:2, s:"Conteúdo cristão", t:"check", e:"1998015504", req:1, max:2, txt:"Qual formato mais ajuda você?", ajuda:"Marque até 2.", ops:["Vídeo curto","Pregação ou estudo longo","Áudio para ouvir fazendo outra coisa","PDF ou e-book para ler","Curso com aulas e exercícios","Música"]},
+  {id:"q13", sec:2, s:"Conteúdo cristão", t:"radio", e:"1881688886", req:1, txt:"Em que horário você costuma ver ou ouvir esse conteúdo?", ops:["Cedo, antes de começar o dia","Durante o dia (trajeto, intervalo)","À noite","De madrugada"]},
+  {id:"q14", sec:2, s:"Conteúdo cristão", t:"text", e:"1059095193", req:0, txt:"Quais pastores, ministérios ou criadores de conteúdo você acompanha?", ajuda:"Opcional.", ph:"Escreva aqui"},
+  {id:"q15", sec:3, s:"Materiais e compras", t:"check", e:"1487722810", req:1, txt:"Nos últimos 12 meses, você comprou algum destes?", ajuda:"Pode marcar mais de uma.", ops:["Livro cristão impresso","E-book cristão","Curso cristão online","Ingresso de conferência ou evento","Não comprei nenhum"], so:"Não comprei nenhum"},
+  {id:"q16", sec:3, s:"Materiais e compras", t:"radio", e:"1942804627", req:1, txt:"Quanto você pagou no último material cristão digital que comprou?", ops:["Nunca comprei","Até R$ 20","De R$ 21 a R$ 50","De R$ 51 a R$ 100","Mais de R$ 100"]},
+  {id:"q17", sec:3, s:"Materiais e compras", t:"grid", req:1, txt:"Quanto cada tema interessa a você?", ajuda:"Toque numa opção em cada linha.", cols:["Não me interessa","Talvez","Quero muito"], curtas:["Não","Talvez","Quero muito"],
+    rows:[["1873783074","Kit de culto no lar com roteiros prontos"],["919823671","Jornada de oração de 21 dias, um passo por dia"],["1776639327","Estudo bíblico pronto para célula"],["417366796","Palavra do dia para casais"],["157236864","Palavra do dia para pais e mães"],["1262575546","Curso para jovens e adolescentes"],["262435350","Material para crianças e EBD"],["755864267","Louvores e músicas originais"]]},
+  {id:"q18", sec:3, s:"Materiais e compras", t:"radio", e:"178214497", req:1, txt:"Por um material digital que resolvesse uma necessidade sua, quanto você pagaria sem pensar duas vezes?", ops:["Só uso conteúdo gratuito","Até R$ 10","De R$ 11 a R$ 20","De R$ 21 a R$ 35","De R$ 36 a R$ 50","Mais de R$ 50"]},
+  {id:"q19", sec:3, s:"Materiais e compras", t:"radio", e:"316823864", req:1, txt:"Como prefere pagar?", ops:["Pix","Cartão à vista","Cartão parcelado","Boleto"]},
+  {id:"q20", sec:3, s:"Materiais e compras", t:"check", e:"1523548748", req:1, txt:"O que faria você desistir de comprar um material cristão pela internet?", ajuda:"Pode marcar mais de uma.", ops:["Medo de golpe","Prefiro conteúdo gratuito","Não sei se vou usar mesmo","Achar caro","Dificuldade para baixar ou acessar","Não conhecer quem vende"]},
+  {id:"q21", sec:3, s:"Materiais e compras", t:"radio", e:"1064290920", req:1, txt:"Você tem filhos de 13 a 25 anos ou trabalha com jovens na igreja?", ops:["Sim","Não"]},
+  {id:"q22", sec:4, s:"Sobre os jovens", t:"check", e:"1310727368", req:1, max:2, se:"q21=Sim", txt:"Qual o maior desafio com os jovens hoje?", ajuda:"Marque até 2.", ops:["Afastamento da igreja","Excesso de celular e redes sociais","Ansiedade e emocional","Namoro e sexualidade","Dúvidas sobre a fé","Relação com os pais"]},
+  {id:"q23", sec:4, s:"Sobre os jovens", t:"radio", e:"182549299", req:1, se:"q21=Sim", txt:"Você investiria num curso cristão para o jovem fazer, com um guia para você acompanhar?", ops:["Sim","Talvez, depende do preço","Não"]},
+  {id:"q24", sec:5, s:"Seu pedido", t:"area", e:"887336775", req:0, txt:"Se você pudesse pedir um material que ajudasse você hoje na fé ou na família, qual seria?", ajuda:"Opcional, mas é a pergunta que mais ajuda a gente.", ph:"Escreva do seu jeito"},
+  {id:"contato", sec:6, s:"Quase lá", t:"contato", req:0, txt:"Quer receber novidades?"}
+];
+const AUT = ["Quero receber novidades do Palavra & Oração por WhatsApp e e-mail.",
+  "Autorizo que minhas respostas, inclusive sobre minha igreja e minha vida de fé, sejam guardadas junto com meu contato, para o Palavra & Oração me indicar materiais adequados ao meu perfil."];
+
+let R = {}, pos = -1, enviado = false;
+const CH = "pesquisa-po-v1";
+try { const s = JSON.parse(localStorage.getItem(CH) || "null"); if (s) { R = s.R || {}; pos = s.pos ?? -1; enviado = !!s.enviado; } } catch (e) {}
+function salvar() { try { localStorage.setItem(CH, JSON.stringify({R, pos, enviado})); } catch (e) {} }
+
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ativa = (q) => !q.se || R[q.se.split("=")[0]] === q.se.split("=")[1];
+const visiveis = () => Q.filter(ativa);
+
+function render(mesma) {
+  const main = $("#main"), seg = $("#seguir"), vol = $("#voltar"), nav = $("#nav");
+  if (enviado) return obrigado();
+  if (pos < 0) {
+    $("#passo").textContent = ""; $("#barra").classList.add("oculto");
+    main.innerHTML = `<section class="tela"><div class="capa">
+      <p class="secao">Pesquisa Palavra &amp; Oração</p>
+      <h1>Como podemos servir você e sua família na fé?</h1>
+      <p>A gente faz materiais cristãos para a oração e o culto em família. Antes de lançar os próximos, queremos ouvir você.</p>
+      <div class="chips"><span>⏱ 5 minutos</span><span>👆 quase tudo de tocar</span><span>🔒 para maiores de 18</span></div>
+      <div class="presente"><span class="ic">🎁</span><span><b>Presente no final</b><small>A Jornada de 7 dias de oração pela família, com e-book e vídeos.</small></span></div>
+    </div></section>`;
+    vol.classList.add("oculto"); seg.textContent = "Começar"; seg.disabled = false; return;
+  }
+  vol.classList.remove("oculto"); $("#barra").classList.remove("oculto");
+  const vs = visiveis(), q = vs[pos];
+  $("#passo").textContent = `${pos + 1} de ${vs.length}`;
+  $("#barraI").style.width = `${Math.round((pos) / vs.length * 100)}%`;
+  let h = `<section class="tela${mesma ? " sem" : ""}"><p class="secao">${esc(q.s)}</p><h2>${esc(q.txt)}</h2>${q.ajuda ? `<p class="ajuda">${esc(q.ajuda)}</p>` : ""}`;
+  if (q.t === "radio" || q.t === "check") {
+    const v = R[q.id] || (q.t === "check" ? [] : "");
+    h += `<div class="ops">` + q.ops.map((o, i) => {
+      const on = q.t === "check" ? v.includes(o) : v === o;
+      const off = q.t === "check" && q.max && !on && v.length >= q.max;
+      return `<button type="button" class="op ${q.t === "check" ? "cx" : ""} ${on ? "on" : ""} ${off ? "off" : ""}" data-i="${i}"><span class="mk"></span><span>${esc(o)}</span></button>`;
+    }).join("") + `</div>`;
+  } else if (q.t === "text") {
+    h += `<input type="text" id="campo" value="${esc(R[q.id] || "")}" placeholder="${esc(q.ph || "")}" autocomplete="off">`;
+  } else if (q.t === "area") {
+    h += `<textarea id="campo" placeholder="${esc(q.ph || "")}">${esc(R[q.id] || "")}</textarea>`;
+  } else if (q.t === "grid") {
+    const v = R[q.id] || {};
+    h += `<div class="grade">` + q.rows.map(([rid, nome]) => `<div class="linha ${v[rid] ? "feita" : ""}"><p>${esc(nome)}</p><div class="pills">` +
+      q.cols.map((c, j) => `<button type="button" class="${v[rid] === c ? "on" : ""}" data-r="${rid}" data-c="${j}">${esc(q.curtas[j])}</button>`).join("") + `</div></div>`).join("") + `</div>`;
+  } else if (q.t === "contato") {
+    const c = R.contato || {nome: "", zap: "", email: "", aut: []};
+    h = `<section class="tela${mesma ? " sem" : ""}"><p class="secao">Quase lá</p><h2>Quer receber novidades?</h2>
+      <p class="ajuda">Seu presente aparece assim que você enviar. Se quiser receber também os próximos materiais, deixe seu contato. É opcional.</p>
+      <label class="campo" for="nome">Seu primeiro nome</label><input type="text" id="nome" value="${esc(c.nome)}" autocomplete="given-name">
+      <label class="campo" for="zap">WhatsApp com DDD (só números)</label><input type="tel" id="zap" value="${esc(c.zap)}" inputmode="numeric" placeholder="51999998888" autocomplete="tel-national">
+      <label class="campo" for="email">E-mail</label><input type="email" id="email" value="${esc(c.email)}" autocomplete="email" placeholder="voce@email.com">
+      <div class="ops">` + AUT.map((a, i) => `<button type="button" class="op cx ${c.aut.includes(a) ? "on" : ""}" data-a="${i}"><span class="mk"></span><span style="font-size:15px">${esc(a)}</span></button>`).join("") + `</div>
+      <p class="lgpd">Quem coleta: Palavra &amp; Oração (projetopalavraeoracao@gmail.com). Usamos seus dados só para o que você autorizar acima. Não vendemos nem repassamos a ninguém, e você pode pedir para sair a qualquer momento. <a href="/privacidade/" target="_blank" rel="noopener">Política de privacidade</a></p>`;
+  }
+  h += `<div class="erro" id="erro"></div></section>`;
+  main.innerHTML = h;
+  seg.textContent = q.t === "contato" ? "Ver meu presente" : "Próxima";
+  seg.disabled = false;
+  ligar(q);
+  if (!mesma) window.scrollTo({top: 0});
+}
+
+function ligar(q) {
+  if (q.t === "radio") {
+    document.querySelectorAll(".op").forEach((b) => b.onclick = () => {
+      R[q.id] = q.ops[+b.dataset.i];
+      salvar(); render(true); setTimeout(avancar, 230);
+    });
+  } else if (q.t === "check") {
+    document.querySelectorAll(".op").forEach((b) => b.onclick = () => {
+      const o = q.ops[+b.dataset.i]; let v = (R[q.id] || []).slice();
+      if (v.includes(o)) v = v.filter((x) => x !== o);
+      else {
+        if (q.so && o === q.so) v = [o];
+        else { v = v.filter((x) => x !== q.so); if (q.max && v.length >= q.max) return; v.push(o); }
+      }
+      R[q.id] = v; salvar(); render(true);
+    });
+  } else if (q.t === "text" || q.t === "area") {
+    const c = $("#campo"); c.oninput = () => { R[q.id] = c.value; salvar(); };
+    if (q.t === "text") c.onkeydown = (ev) => { if (ev.key === "Enter") avancar(); };
+  } else if (q.t === "grid") {
+    document.querySelectorAll(".pills button").forEach((b) => b.onclick = () => {
+      const v = Object.assign({}, R[q.id] || {}); v[b.dataset.r] = q.cols[+b.dataset.c]; R[q.id] = v; salvar(); render(true);
+    });
+  } else if (q.t === "contato") {
+    const c = R.contato || {nome: "", zap: "", email: "", aut: []};
+    ["nome", "zap", "email"].forEach((k) => $("#" + k).oninput = (ev) => { c[k] = ev.target.value.trim(); R.contato = c; salvar(); });
+    document.querySelectorAll("[data-a]").forEach((b) => b.onclick = () => {
+      const a = AUT[+b.dataset.a]; c.aut = c.aut.includes(a) ? c.aut.filter((x) => x !== a) : c.aut.concat(a); R.contato = c; salvar(); render(true);
+    });
+  }
+}
+
+function valida(q) {
+  const v = R[q.id];
+  if (q.t === "grid") return q.rows.every(([rid]) => v && v[rid]) ? "" : "Escolha uma opção em cada linha.";
+  if (q.t === "contato") {
+    const c = R.contato || {};
+    if (c.zap && !/^\d{10,11}$/.test(c.zap)) return "WhatsApp: digite só os números, com DDD.";
+    if (c.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(c.email)) return "Confira o e-mail digitado.";
+    return "";
+  }
+  if (!q.req) return "";
+  if (q.t === "check") return v && v.length ? "" : "Marque pelo menos uma opção.";
+  return v && String(v).trim() ? "" : (q.t === "radio" ? "Escolha uma opção." : "Responda para continuar.");
+}
+
+function avancar() {
+  if (pos < 0) { pos = 0; salvar(); return render(); }
+  const vs = visiveis(), q = vs[pos], err = valida(q);
+  if (err) { const e = $("#erro"); e.textContent = err; e.scrollIntoView({block: "center", behavior: "smooth"}); return; }
+  if (pos < vs.length - 1) { pos++; salvar(); return render(); }
+  enviar();
+}
+
+function voltar() { if (pos >= 0) { pos--; salvar(); render(); } }
+
+async function enviar() {
+  const seg = $("#seguir"); seg.disabled = true; seg.textContent = "Enviando...";
+  const p = new URLSearchParams();
+  for (const q of Q) {
+    if (!ativa(q)) continue;
+    const v = R[q.id];
+    if (q.t === "grid") { for (const [rid] of q.rows) if (v && v[rid]) p.append("entry." + rid, v[rid]); }
+    else if (q.t === "check") (v || []).forEach((x) => p.append("entry." + q.e, x));
+    else if (q.t === "contato") {
+      const c = R.contato || {};
+      if (c.nome) p.append("entry.590422159", c.nome);
+      if (c.zap) p.append("entry.314112366", c.zap);
+      if (c.email) p.append("entry.1311387705", c.email);
+      (c.aut || []).forEach((a) => p.append("entry.496218351", a));
+    } else if (v && String(v).trim()) p.append("entry." + q.e, String(v).trim());
+  }
+  const secs = [0, 1, 2, 3].concat(R.q21 === "Sim" ? [4] : []).concat([5, 6]);
+  p.append("pageHistory", secs.join(","));
+  p.append("fvv", "1");
+  try {
+    await fetch(FORM, {method: "POST", mode: "no-cors", body: p});
+    enviado = true; salvar(); obrigado();
+  } catch (e) {
+    seg.disabled = false; seg.textContent = "Tentar enviar de novo";
+    $("#erro").textContent = "Não conseguimos enviar. Confira sua internet e toque de novo.";
+  }
+}
+
+function obrigado() {
+  $("#passo").textContent = ""; $("#barraI").style.width = "100%"; $("#nav").classList.add("oculto");
+  $("#main").innerHTML = `<section class="tela"><div class="capa">
+    <div class="ok">✓</div>
+    <h1>Obrigado por responder!</h1>
+    <p>Sua resposta ajuda a gente a fazer materiais que servem de verdade para a sua família. Aqui está o seu presente: a <strong>Jornada de 7 dias de oração pela família</strong>.</p>
+    <div class="grandes">
+      <a class="gb" href="${EBOOK}" target="_blank" rel="noopener"><span class="ic">📖</span><span><b>Baixar o e-book</b><small>A leitura, a oração e o passo de cada dia</small></span></a>
+      <a class="gb yt" href="${PLAYLIST}" target="_blank" rel="noopener"><span class="ic">▶</span><span><b>Assistir aos vídeos</b><small>Os 7 dias no YouTube, em ordem</small></span></a>
+    </div>
+    <p class="aviso">Os dois abrem numa aba nova. Esta página continua aqui, e se você fechar e abrir de novo, o presente continua aparecendo.</p>
+  </div>
+  <div class="cartao"><img src="/kit/img/capa.jpg" alt="Capa do Kit Culto no Lar"><div>
+    <h3>Quer continuar orando em família?</h3>
+    <p>Kit Culto no Lar: 12 roteiros prontos para reunir a família em volta da Bíblia, uma vez por semana. R$ 15.</p>
+    <a href="/kit/">Conhecer o kit →</a></div></div>
+  <p class="aviso" style="margin-top:22px">Quer mandar a pesquisa para alguém? Compartilhe este endereço: <b>projetopalavraeoracao.com.br/pesquisa</b></p>
+  </section>`;
+  window.scrollTo({top: 0});
+}
+
+$("#seguir").onclick = avancar;
+$("#voltar").onclick = voltar;
+const vs0 = visiveis(); if (pos >= vs0.length) pos = vs0.length - 1;
+render();
+</script>
+</body>
+</html>
