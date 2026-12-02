@@ -1,0 +1,395 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atividades bíblicas para crianças | Palavra &amp; Oração</title>
+<meta name="description" content="12 histórias da Bíblia para ler junto, conversar e colorir: imprima ou pinte no celular. Para crianças de 4 a 10 anos. R$ 20.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Palavra &amp; Oração"><meta property="og:title" content="Atividades bíblicas para crianças"><meta property="og:description" content="12 histórias da Bíblia para ler junto, conversar e colorir: imprima ou pinte no celular. Para crianças de 4 a 10 anos. R$ 20."><meta property="og:url" content="https://projetopalavraeoracao.com.br/criancas/"><meta property="og:image" content="https://projetopalavraeoracao.com.br/criancas/img/og-criancas.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" href="/kit/img/marca.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --yellow: #FFD65C; --cream: #FFFCF6; --butter: #FFF3D1; --ink: #2A2522; --muted: #6E645B; --line: #EDE3D3;
+    --red: #E4483A; --red-dark: #C0352A; --orange: #F08A1C; --mustard: #E0A800; --green: #3BA55C; --blue: #2F80D1; --purple: #8A5CC7;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: "Lora", Georgia, serif; font-size: 18px; line-height: 1.6; color: var(--ink); background: var(--cream); -webkit-font-smoothing: antialiased; }
+  img { max-width: 100%; display: block; }
+  .wrap { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+  h1, h2, h3 { font-family: "Poppins", system-ui, sans-serif; font-weight: 700; line-height: 1.1; margin: 0; }
+  h2 { font-size: clamp(28px, 4vw, 40px); }
+  p { margin: 0 0 14px; }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+  .sans { font-family: "Poppins", system-ui, sans-serif; }
+  .chip { display: inline-block; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 14px; color: #FFF; padding: 5px 14px; border-radius: 999px; background: var(--red); }
+  .rotulo { display: inline-block; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--red); margin-bottom: 10px; }
+  .faixa-cores { display: flex; height: 10px; }
+  .faixa-cores i { flex: 1; }
+  .colorido b:nth-child(6n+1) { color: var(--red); } .colorido b:nth-child(6n+2) { color: var(--orange); } .colorido b:nth-child(6n+3) { color: var(--green); }
+  .colorido b:nth-child(6n+4) { color: var(--blue); } .colorido b:nth-child(6n+5) { color: var(--purple); } .colorido b:nth-child(6n) { color: var(--mustard); }
+
+  .btn { display: inline-block; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 18px; text-decoration: none; background: var(--red); color: #FFF;
+         padding: 16px 30px; border-radius: 999px; box-shadow: 0 5px 0 var(--red-dark); transition: transform .15s ease, box-shadow .15s ease; border: 0; cursor: pointer; }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 7px 0 var(--red-dark); }
+  .btn:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--red-dark); }
+  .garantia { font-family: "Poppins", sans-serif; font-size: 14px; color: #5A4C3C; margin-top: 30px; }
+
+  /* hero */
+  .hero { background: var(--yellow); padding: 22px 0 64px; overflow: hidden; }
+  .topo { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+  .logo { display: inline-flex; align-items: center; gap: 10px; background: #FFF; border-radius: 999px; padding: 7px 18px 7px 10px; text-decoration: none; color: #161616; }
+  .logo img { height: 42px; width: auto; }
+  .logo span { font-family: "Poppins", sans-serif; font-weight: 700; font-size: 15px; line-height: 1.02; }
+  .topo > a:last-child { font-family: "Poppins", sans-serif; font-weight: 500; font-size: 15px; color: var(--ink); }
+  .hero-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 48px; align-items: center; }
+  .hero h1 { font-size: clamp(40px, 5.6vw, 64px); margin: 14px 0 0; }
+  .hero .sub { font-size: 21px; margin: 18px 0 26px; max-width: 30em; }
+  .preco { display: flex; align-items: baseline; gap: 14px; margin-bottom: 22px; font-family: "Poppins", sans-serif; flex-wrap: wrap; }
+  .preco strong { font-size: 46px; font-weight: 700; white-space: nowrap; }
+  .preco span { font-size: 15px; color: #5A4C3C; }
+  .capa-wrap { justify-self: center; }
+  .capa-wrap img { width: min(360px, 76vw); border-radius: 6px; border: 8px solid #FFF; box-shadow: 0 22px 48px rgba(120,70,0,.28); transform: rotate(2.5deg); }
+
+  /* vídeo de apresentação (bloco padrão das páginas) */
+  .apresentacao { padding: 72px 0 24px; text-align: center; }
+  .apresentacao h2 { margin-bottom: 10px; }
+  .apresentacao > .wrap > p { color: var(--muted); max-width: 34em; margin: 0 auto 28px; }
+  .video { position: relative; max-width: 860px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; background: #1C1714;
+           border: 6px solid #FFF; box-shadow: 0 16px 40px rgba(60,40,20,.18); }
+  .video img, .video iframe, .video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border: 0; }
+  .video button { position: absolute; inset: 0; width: 100%; background: linear-gradient(180deg, rgba(20,12,6,0) 40%, rgba(20,12,6,.4)); border: 0; cursor: pointer; }
+  .video .play { position: absolute; left: 50%; top: 50%; width: 92px; height: 92px; margin: -46px 0 0 -46px; border-radius: 50%; background: var(--red);
+                 box-shadow: 0 8px 24px rgba(0,0,0,.3); transition: transform .15s ease; }
+  .video .play::after { content: ""; position: absolute; left: 36px; top: 28px; border-style: solid; border-width: 18px 0 18px 28px; border-color: transparent transparent transparent #FFF; }
+  .video button:hover .play { transform: scale(1.06); }
+  .video .legenda { position: absolute; left: 22px; bottom: 16px; color: #FFF; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 16px; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+  .video .aviso-video { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); background: rgba(255,255,255,.95); color: var(--ink); font-family: "Poppins", sans-serif;
+                        font-size: 14px; padding: 8px 16px; border-radius: 999px; display: none; white-space: nowrap; }
+  .video.sem-video .aviso-video { display: block; }
+  .video.sem-video .legenda { display: none; }
+
+  /* problema */
+  .problema { padding: 64px 0 40px; }
+  .problema .wrap { max-width: 800px; }
+  .frases { font-family: "Poppins", sans-serif; font-weight: 700; font-size: clamp(24px, 3.4vw, 32px); line-height: 1.3; margin: 20px 0 22px; }
+  .frases span { display: block; }
+
+  /* dois jeitos */
+  .jeitos { padding: 48px 0 84px; }
+  .jeitos h2 { text-align: center; }
+  .jeitos .intro { text-align: center; color: var(--muted); margin: 10px auto 34px; }
+  .dois { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .dois article { background: #FFF; border: 1px solid var(--line); border-radius: 22px; padding: 26px 26px 22px; }
+  .dois .vis { height: 380px; display: grid; place-items: center; background: var(--butter); border-radius: 16px; margin-bottom: 20px; overflow: hidden; }
+  .dois .vis.papel img { height: 330px; width: auto; border-radius: 3px; box-shadow: 0 12px 28px rgba(60,40,20,.2); transform: rotate(-2deg); }
+  .dois h3 { font-size: 22px; margin: 12px 0 8px; }
+  .dois p { color: var(--muted); font-size: 17px; margin-bottom: 8px; }
+  .btn-azul { background: var(--blue); box-shadow: 0 5px 0 #1F5FA3; font-size: 16px; padding: 13px 24px; margin-top: 10px; }
+  .btn-azul:hover { box-shadow: 0 7px 0 #1F5FA3; }
+  .dois .obs { font-family: "Poppins", sans-serif; font-size: 14px; color: var(--ink); font-weight: 500; }
+  .cel { display: block; width: 172px; padding: 7px; background: #1E1A18; border-radius: 30px; box-shadow: 0 18px 36px rgba(40,25,10,.3); }
+  .cel img { width: 100%; border-radius: 24px; display: block; }
+  .capa-wrap { position: relative; }
+  .cel.mini { position: absolute; width: 132px; right: -30px; bottom: -36px; padding: 5px; border-radius: 24px; transform: rotate(-4deg); }
+  .cel.mini img { border-radius: 19px; }
+
+  /* o que vem */
+  .kit { background: var(--butter); padding: 80px 0; }
+  .kit-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; margin-top: 30px; }
+  .itens { list-style: none; padding: 0; margin: 0; }
+  .itens li { display: grid; grid-template-columns: 30px 1fr; column-gap: 14px; padding: 14px 0; border-bottom: 1px dotted #D9CCB8; }
+  .itens li::before { content: ""; grid-row: span 2; width: 18px; height: 18px; border-radius: 50%; margin-top: 5px; background: var(--c); }
+  .itens b { font-family: "Poppins", sans-serif; font-size: 18px; }
+  .itens span { color: var(--muted); font-size: 17px; }
+  .paginas { position: relative; min-height: 540px; }
+  .paginas img { position: absolute; width: 68%; border-radius: 4px; box-shadow: 0 16px 38px rgba(60,40,20,.2); }
+  .paginas img:first-child { left: 0; top: 30px; transform: rotate(-4deg); }
+  .paginas img:last-child { right: 0; top: 0; transform: rotate(3deg); }
+
+  /* histórias */
+  .historias { padding: 80px 0; }
+  .historias .intro { color: var(--muted); margin: 12px 0 30px; }
+  .grade { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; list-style: none; padding: 0; margin: 0; }
+  .grade li { background: #FFF; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); }
+  .grade img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-bottom: 1px solid var(--line); }
+  .grade div { display: flex; gap: 10px; align-items: center; padding: 12px 14px; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 15px; line-height: 1.25; }
+  .grade i { flex: none; width: 28px; height: 28px; border-radius: 50%; color: #FFF; font-style: normal; font-size: 13px; display: grid; place-items: center; }
+
+  /* como funciona */
+  .como { background: var(--yellow); padding: 80px 0; }
+  .passos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; list-style: none; padding: 0; margin: 30px 0 0; counter-reset: p; }
+  .passos li { counter-increment: p; background: #FFF; border-radius: 18px; padding: 24px 22px; }
+  .passos li::before { content: counter(p); display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--c); color: #FFF;
+                       font-family: "Poppins", sans-serif; font-weight: 700; font-size: 20px; margin-bottom: 14px; }
+  .passos b { display: block; font-family: "Poppins", sans-serif; font-size: 19px; margin-bottom: 6px; }
+  .passos span { color: var(--muted); font-size: 16px; line-height: 1.5; }
+  .imprimir { margin-top: 26px; background: #FFF; border: 3px dashed var(--ink); border-radius: 18px; padding: 22px 26px; display: flex; gap: 20px; align-items: flex-start; }
+  .imprimir svg { flex: none; }
+  .imprimir h3 { font-size: 20px; margin-bottom: 6px; }
+  .imprimir p { margin: 0 0 6px; font-size: 16px; }
+
+  /* faq */
+  .faq { padding: 80px 0; }
+  .faq .wrap { max-width: 800px; }
+  details { border-bottom: 1px dotted #D9CCB8; padding: 16px 0; }
+  summary { cursor: pointer; font-family: "Poppins", sans-serif; font-weight: 600; font-size: 18px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; color: var(--red); font-size: 26px; line-height: 1; }
+  details[open] summary::after { content: "−"; }
+  details p { margin: 10px 0 0; color: var(--muted); }
+
+  /* final */
+  .final { background: var(--yellow); text-align: center; padding: 72px 0 84px; }
+  .leque { display: flex; justify-content: center; margin: 0 auto 40px; max-width: 620px; }
+  .leque img { width: 36%; border: 7px solid #FFF; border-radius: 6px; box-shadow: 0 14px 30px rgba(120,70,0,.25); }
+  .leque img:nth-child(1) { transform: rotate(-7deg) translate(18%, 6%); }
+  .leque img:nth-child(2) { transform: rotate(0deg); position: relative; z-index: 1; }
+  .leque img:nth-child(3) { transform: rotate(7deg) translate(-18%, 6%); }
+  .final h2 { max-width: 16em; margin: 0 auto 14px; }
+  .final p { max-width: 34em; margin: 0 auto 24px; color: #4A3A2E; }
+  .final .preco { justify-content: center; }
+  .final .garantia { margin: 30px auto 0; }
+
+  footer { background: var(--ink); color: #CFC6BC; font-family: "Poppins", sans-serif; font-size: 13px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 24px; padding-bottom: 96px; }
+  footer a { color: #CFC6BC; }
+
+  .barra { display: none; }
+
+  @media (max-width: 860px) {
+    body { font-size: 17px; }
+    .topo { margin-bottom: 28px; }
+    .logo img { height: 34px; }
+    .logo span { font-size: 13px; }
+    .hero-grid, .kit-grid { grid-template-columns: 1fr; gap: 32px; }
+    .capa-wrap { order: -1; }
+    .capa-wrap img { width: min(250px, 62vw); }
+    .apresentacao { padding-top: 56px; }
+    .video { border-width: 4px; border-radius: 16px; }
+    .video .play { width: 72px; height: 72px; margin: -36px 0 0 -36px; }
+    .video .play::after { left: 28px; top: 21px; border-width: 15px 0 15px 23px; }
+    .dois { grid-template-columns: 1fr; }
+    .dois .vis { height: 320px; }
+    .dois .vis.papel img { height: 280px; }
+    .cel { width: 146px; }
+    .cel.mini { width: 92px; right: -12px; bottom: -22px; }
+    .dois article { padding: 18px 18px 16px; }
+    .paginas { min-height: 0; display: flex; gap: 12px; }
+    .paginas img { position: static; width: 50%; transform: none !important; }
+    .grade { grid-template-columns: 1fr 1fr; gap: 12px; }
+    .grade div { font-size: 14px; padding: 10px; }
+    .passos { grid-template-columns: 1fr; }
+    .imprimir { flex-direction: column; gap: 10px; padding: 18px; }
+    .barra { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; background: var(--ink); padding: 12px 16px; gap: 12px; align-items: center;
+             justify-content: space-between; box-shadow: 0 -6px 20px rgba(0,0,0,.2); transform: translateY(110%); transition: transform .25s ease; }
+    .barra.on { transform: none; }
+    .barra .sans { color: #FFF; font-size: 14px; line-height: 1.3; }
+    .barra strong { color: var(--yellow); font-size: 20px; display: block; }
+    .barra .btn { padding: 11px 20px; font-size: 16px; box-shadow: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topo">
+      <a class="logo" href="/"><img src="img/i01.png" alt=""><span>Palavra &amp;<br>Oração</span></a>
+      <a href="#perguntas">Dúvidas</a>
+    </div>
+    <div class="hero-grid">
+      <div>
+        <span class="chip">IMPRIMA OU PINTE NO CELULAR</span>
+        <h1>Atividades bíblicas para <span class="colorido"><b>c</b><b>r</b><b>i</b><b>a</b><b>n</b><b>ç</b><b>a</b><b>s</b></span></h1>
+        <p class="sub">12 histórias da Bíblia para ler junto, conversar e colorir, no papel ou na tela do celular. Para crianças de 4 a 10 anos.</p>
+        <div class="preco"><strong>R$ 20</strong><span>pagamento único, acesso na hora</span></div>
+        <a class="btn" href="https://pay.kiwify.com.br/QIYOgzH" id="cta-topo">Quero as atividades</a>
+        <p class="garantia">PDF para imprimir + versão para pintar no celular. 7 dias de garantia.</p>
+      </div>
+      <div class="capa-wrap"><img src="img/i02.jpg" alt="Capa do material Atividades bíblicas para crianças"><span class="cel mini"><img src="img/i03.jpg" alt="Desenho da arca de Noé sendo pintado no celular"></span></div>
+    </div>
+  </div>
+</header>
+<div class="faixa-cores" aria-hidden="true"><i style="background:#E4483A"></i><i style="background:#F08A1C"></i><i style="background:#E0A800"></i><i style="background:#3BA55C"></i><i style="background:#2F80D1"></i><i style="background:#8A5CC7"></i></div>
+
+<main>
+<!-- Vídeo de apresentação: bloco padrão. Aceita YouTube (data-youtube) ou arquivo MP4 (data-mp4). -->
+<section class="apresentacao">
+  <div class="wrap">
+    <h2>Veja o material por dentro</h2>
+    <p>Assista à apresentação e veja como são as histórias, os desenhos e a versão para celular.</p>
+    <div class="video" data-youtube="" data-mp4="img/apresentacao.mp4">
+      <img src="img/poster.jpg" alt="">
+      <button type="button" aria-label="Assistir ao vídeo de apresentação das atividades bíblicas"><span class="play"></span><span class="legenda">Assistir à apresentação</span></button>
+      <span class="aviso-video">O vídeo de apresentação entra aqui.</span>
+    </div>
+  </div>
+</section>
+
+<section class="problema">
+  <div class="wrap">
+    <h2>Se a criança vai pegar o celular, que seja para pintar a Bíblia.</h2>
+    <div class="frases"><span style="color:var(--blue)">A criança vive pedindo o celular.</span><span style="color:var(--orange)">Você quer ensinar a Bíblia.</span><span style="color:var(--red)">Mas não sabe por onde começar.</span></div>
+    <p>Este material junta duas coisas que criança adora: ouvir uma história e pintar. Cada história da Bíblia vem contada numa linguagem que a criança entende, com perguntas para conversar, um versículo para decorar e um desenho grande para colorir.</p>
+    <p>No papel ou na tela, é um tempo bom com os filhos, com a Palavra no meio.</p>
+  </div>
+</section>
+
+<section class="jeitos">
+  <div class="wrap">
+    <h2>Dois jeitos de pintar</h2>
+    <p class="intro">Você escolhe. As mesmas 12 histórias vêm nas duas versões.</p>
+    <div class="dois">
+      <article>
+        <div class="vis papel"><img src="img/i06.jpg" alt="Desenho da criação impresso para colorir"></div>
+        <span class="chip" style="background:var(--orange)">NO PAPEL</span>
+        <h3>Imprima e pinte com lápis de cor</h3>
+        <p>Imprima em casa ou na papelaria, em preto e branco. A criança pinta com lápis de cor, giz de cera ou canetinha. Dá para imprimir quantas vezes quiser.</p>
+      </article>
+      <article>
+        <div class="vis"><span class="cel"><img src="img/i03.jpg" alt="Desenho da arca de Noé sendo pintado no celular"></span></div>
+        <span class="chip" style="background:var(--blue)">NO CELULAR</span>
+        <h3>Toque na cor, toque no desenho</h3>
+        <p>A área fica pintada na hora, sem borrar. Tem pincel para os maiores, botão de desfazer e a história para ler ou ouvir. O desenho pronto vai direto para o WhatsApp dos avós.</p>
+        <p class="obs">Funciona no navegador do celular ou do tablet, sem instalar nada.</p>
+        <a class="btn btn-azul" href="/amostra-pintar/" target="_blank" rel="noopener">Experimentar grátis</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="kit">
+  <div class="wrap">
+    <span class="rotulo">O que vem no material</span>
+    <h2>32 páginas para imprimir + versão para celular</h2>
+    <div class="kit-grid">
+      <ul class="itens">
+        <li style="--c:var(--red)"><b>12 histórias da Bíblia</b><span>Contadas numa linguagem que a criança entende, para um adulto ler em voz alta ou a criança ler sozinha.</span></li>
+        <li style="--c:var(--orange)"><b>12 desenhos grandes para colorir</b><span>Um para cada história, com traço grosso para a criança pintar dentro.</span></li>
+        <li style="--c:var(--blue)"><b>Versão para pintar no celular</b><span>As 12 histórias para pintar tocando na tela, ler ou ouvir, e salvar o desenho pronto.</span></li>
+        <li style="--c:var(--green)"><b>Perguntas, versículo e oração</b><span>Para conversar sobre a história e guardar a Palavra no coração.</span></li>
+        <li style="--c:var(--mustard)"><b>Caça-palavras e complete o versículo</b><span>Atividades extras para as crianças maiores, com respostas no final.</span></li>
+        <li style="--c:var(--purple)"><b>Certificado de pequeno leitor da Bíblia</b><span>Para a criança pintar uma estrela a cada história e receber no final.</span></li>
+      </ul>
+      <div class="paginas">
+        <img src="img/i07.jpg" alt="Página da história A criação">
+        <img src="img/i06.jpg" alt="Desenho da criação para colorir">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="historias">
+  <div class="wrap">
+    <h2>As 12 histórias</h2>
+    <p class="intro">Do Antigo ao Novo Testamento, das mais conhecidas às favoritas das crianças.</p>
+    <ol class="grade">
+      <li><img src="img/i08.jpg" alt="Desenho para colorir: A criação"><div><i style="background:#E4483A">1</i>A criação</div></li>
+      <li><img src="img/i09.jpg" alt="Desenho para colorir: A arca de Noé"><div><i style="background:#F08A1C">2</i>A arca de Noé</div></li>
+      <li><img src="img/i10.jpg" alt="Desenho para colorir: José e a túnica colorida"><div><i style="background:#E0A800">3</i>José e a túnica colorida</div></li>
+      <li><img src="img/i11.jpg" alt="Desenho para colorir: O bebê Moisés no rio"><div><i style="background:#3BA55C">4</i>O bebê Moisés no rio</div></li>
+      <li><img src="img/i12.jpg" alt="Desenho para colorir: A travessia do mar Vermelho"><div><i style="background:#2F80D1">5</i>A travessia do mar Vermelho</div></li>
+      <li><img src="img/i13.jpg" alt="Desenho para colorir: Davi e Golias"><div><i style="background:#8A5CC7">6</i>Davi e Golias</div></li>
+      <li><img src="img/i14.jpg" alt="Desenho para colorir: Daniel na cova dos leões"><div><i style="background:#E4483A">7</i>Daniel na cova dos leões</div></li>
+      <li><img src="img/i15.jpg" alt="Desenho para colorir: Jonas e o grande peixe"><div><i style="background:#F08A1C">8</i>Jonas e o grande peixe</div></li>
+      <li><img src="img/i16.jpg" alt="Desenho para colorir: O nascimento de Jesus"><div><i style="background:#E0A800">9</i>O nascimento de Jesus</div></li>
+      <li><img src="img/i17.jpg" alt="Desenho para colorir: Jesus acalma a tempestade"><div><i style="background:#3BA55C">10</i>Jesus acalma a tempestade</div></li>
+      <li><img src="img/i18.jpg" alt="Desenho para colorir: Os cinco pães e os dois peixes"><div><i style="background:#2F80D1">11</i>Os cinco pães e os dois peixes</div></li>
+      <li><img src="img/i19.jpg" alt="Desenho para colorir: Jesus e as crianças"><div><i style="background:#8A5CC7">12</i>Jesus e as crianças</div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="como">
+  <div class="wrap">
+    <h2>Como funciona</h2>
+    <ol class="passos">
+      <li style="--c:var(--red)"><b>Receba no e-mail</b><span>O acesso chega na hora: o PDF para imprimir, com o link da versão para celular.</span></li>
+      <li style="--c:var(--blue)"><b>Escolha como pintar</b><span>Imprima em casa ou na papelaria, ou abra direto no celular.</span></li>
+      <li style="--c:var(--green)"><b>Leia, converse e pinte</b><span>Uma história por dia ou por semana, no ritmo da sua família.</span></li>
+    </ol>
+    <div class="imprimir">
+      <svg width="56" height="56" viewBox="0 0 64 64" fill="none" stroke="#2A2522" stroke-width="3.2" stroke-linejoin="round" aria-hidden="true"><rect x="18" y="6" width="28" height="52" rx="6" fill="#FFF"/><rect x="22" y="13" width="20" height="34" rx="2" fill="#FFE08A"/><path d="M29 52h6" stroke-linecap="round"/><path d="M26 30l4 4 8-9" stroke="#E4483A" stroke-linecap="round"/></svg>
+      <div>
+        <h3>Não tem impressora? Sem problema.</h3>
+        <p>A criança pinta direto no celular. E se quiser o papel, mande o PDF pelo WhatsApp para uma papelaria ou copiadora e peça: "preto e branco, folha A4, só a frente".</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="perguntas">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div style="margin-top:24px">
+      <details><summary>Para qual idade é o material?</summary><p>De 4 a 10 anos. Os pequenos escutam a história e pintam. Os maiores leem sozinhos e fazem o caça-palavras e o complete o versículo.</p></details>
+      <details><summary>Como funciona a versão para celular?</summary><p>Você recebe um link. Abre no navegador do celular, Android ou iPhone, escolhe a história e pinta tocando na tela. Não precisa instalar aplicativo, e o desenho fica salvo no aparelho para continuar depois.</p></details>
+      <details><summary>Funciona no tablet e no computador?</summary><p>Funciona. No tablet fica ainda melhor, porque o desenho aparece maior.</p></details>
+      <details><summary>Preciso ter impressora?</summary><p>Não. A criança pode pintar direto no celular. Se quiser o papel, dá para imprimir numa papelaria ou copiadora: é só mandar o arquivo e pedir em preto e branco, folha A4.</p></details>
+      <details><summary>Posso imprimir mais de uma vez?</summary><p>Pode. Tem mais de um filho? Imprima os desenhos para cada um. Acabou a folha? Imprima de novo.</p></details>
+      <details><summary>Posso usar na escola bíblica ou no ministério infantil?</summary><p>Pode imprimir para a sua turma. Só não é permitido revender o material.</p></details>
+      <details><summary>Como eu recebo?</summary><p>Logo após a confirmação do pagamento, você recebe no e-mail cadastrado o acesso à área do material, onde baixa o PDF. O link da versão para celular está no próprio PDF.</p></details>
+      <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Se não fizer sentido para a sua família, devolvemos o valor.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="comprar">
+  <div class="wrap">
+    <div class="leque" aria-hidden="true"><img src="img/i20.jpg" alt=""><img src="img/i21.jpg" alt=""><img src="img/i22.jpg" alt=""></div>
+    <h2>Uma tarde com os filhos, a Bíblia e muita cor.</h2>
+    <p>12 histórias para imprimir ou pintar no celular, atividades extras e certificado. 7 dias de garantia.</p>
+    <div class="preco"><strong>R$ 20</strong><span>pagamento único</span></div>
+    <a class="btn" href="https://pay.kiwify.com.br/QIYOgzH">Quero as atividades</a>
+    <p class="garantia">Pix ou cartão. Acesso imediato ao PDF e à versão para celular.</p>
+  </div>
+</section>
+</main>
+
+<div class="faixa-cores" aria-hidden="true"><i style="background:#E4483A"></i><i style="background:#F08A1C"></i><i style="background:#E0A800"></i><i style="background:#3BA55C"></i><i style="background:#2F80D1"></i><i style="background:#8A5CC7"></i></div>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Palavra &amp; Oração</span>
+    <span><a href="/privacidade/">Política de privacidade</a> &nbsp; <a href="/termos/">Termos de uso</a> &nbsp; <a href="mailto:projetopalavraeoracao@gmail.com">Contato</a></span>
+  </div>
+</footer>
+
+<div class="barra" id="barra" aria-hidden="true">
+  <div class="sans">Atividades bíblicas<strong>R$ 20</strong></div>
+  <a class="btn" href="https://pay.kiwify.com.br/QIYOgzH" tabindex="-1">Quero as atividades</a>
+</div>
+
+<script>
+  // Barra de compra no celular: aparece depois que a pessoa rola além do botão do topo
+  const barra = document.getElementById('barra');
+  const topo = document.getElementById('cta-topo');
+  const final = document.getElementById('comprar');
+  let topoVisivel = true, finalVisivel = false;
+  const atualiza = () => barra.classList.toggle('on', !topoVisivel && !finalVisivel);
+  new IntersectionObserver(([e]) => { topoVisivel = e.isIntersecting || e.boundingClientRect.top > 0; atualiza(); }).observe(topo);
+  new IntersectionObserver(([e]) => { finalVisivel = e.isIntersecting; atualiza(); }).observe(final);
+
+  // Vídeo de apresentação: só carrega quando a pessoa clica (YouTube ou arquivo MP4)
+  document.querySelectorAll('.video').forEach((v) => {
+    v.querySelector('button').addEventListener('click', () => {
+      const id = (v.dataset.youtube || '').trim();
+      const mp4 = (v.dataset.mp4 || '').trim();
+      if (id) {
+        v.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) +
+          '?autoplay=1&rel=0" title="Vídeo de apresentação" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';
+      } else if (mp4) {
+        const video = document.createElement('video');
+        video.src = mp4; video.controls = true; video.autoplay = true; video.playsInline = true;
+        v.innerHTML = ''; v.appendChild(video); video.play().catch(() => {});
+      } else {
+        v.classList.add('sem-video');
+      }
+    });
+  });
+</script>
+</body>
+</html>
