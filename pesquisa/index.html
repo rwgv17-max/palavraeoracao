@@ -82,6 +82,7 @@ footer.nav{position:sticky;bottom:0;background:linear-gradient(transparent,var(-
 .ok{width:62px;height:62px;border-radius:50%;background:#fff;display:grid;place-items:center;font:700 30px Poppins;color:var(--ok);margin-bottom:14px}
 .oculto{display:none!important}
 </style>
+<script src="/js/contador.js" defer></script>
 </head>
 <body>
 <div class="app">
@@ -274,6 +275,7 @@ async function enviar() {
   try {
     await fetch(FORM, {method: "POST", mode: "no-cors", body: p});
     enviado = true; salvar(); obrigado();
+    if (window.poEvento) poEvento('Lead', {content_name: 'Pesquisa'});
   } catch (e) {
     seg.disabled = false; seg.textContent = "Tentar enviar de novo";
     $("#erro").textContent = "Não conseguimos enviar. Confira sua internet e toque de novo.";

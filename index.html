@@ -130,6 +130,7 @@
   @media (max-width: 520px) { .bgrid { grid-template-columns: 1fr; } .acoes .btn { flex: 1; text-align: center; font-size: 16px; padding: 14px 12px; white-space: nowrap; } }
   @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 </style>
+<script src="/js/contador.js" defer></script>
 </head>
 <body>
 
@@ -301,6 +302,7 @@
     try {
       await fetch(FORM, { method: "POST", mode: "no-cors", body: p });
       lembrar(material, "1");
+      if (window.poEvento) poEvento("Lead", { content_name: "Avise-me: " + material });
       if (botao) { botao.textContent = "Você será avisado"; botao.classList.add("ok"); }
       dlg.close();
     } catch (e) { erro("Não conseguimos enviar. Confira sua internet e tente de novo."); }
